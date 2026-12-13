@@ -1,9 +1,10 @@
 ---
-title: "Why Chinese People Drink Hot Water (And Why It Shocked Me)"
+title: "Why Chinese People Drink Hot Water"
 description: "In Europe, hot water costs €3. In China, it's free everywhere. This is the story of China's most surprising drink."
 publishedAt: 2026-07-22
 category: "culture"
 image: "/images/blog/china-hot-water-culture.webp"
+author: "YOGOTOCHINA Editorial"
 ---
 
 

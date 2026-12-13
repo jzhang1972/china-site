@@ -1,5 +1,5 @@
 ---
-title: "China eSIM with VPN: Which Ones Actually Work (2026)"
+title: "China eSIM with VPN: Which Ones Actually Work"
 description: "Not every China eSIM bypasses the firewall. Compare 5 travel eSIMs that route through Hong Kong, with 2026 prices, iOS/Android setup steps, and a fix-it checklist for activation failures."
 publishedAt: 2026-10-26
 updatedAt: 2026-11-16

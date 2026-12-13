@@ -1,10 +1,11 @@
 ---
-title: "A Guangxi Grandma Fed a Cyclist. This Is China."
+title: "A Guangxi Grandma Fed a Cyclist: A China Travel Story"
 description: "An American cyclist lost in rural Guangxi. A 72-year-old woman who wouldn't let him leave hungry. A story that went viral."
 publishedAt: 2026-07-18
 category: "stories"
 image: "/images/stories/guangxi-grandma-feeds-cyclist-2.webp"
 featured: false
+author: "YOGOTOCHINA Editorial"
 ---
 
 

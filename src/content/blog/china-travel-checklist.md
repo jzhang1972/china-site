@@ -1,9 +1,10 @@
 ---
-title: "China Travel Checklist 2026: What to Set Up Before You Fly"
+title: "China Travel Checklist: Set Up Before You Fly"
 description: "The complete pre-departure checklist for China: set up Alipay, install a China eSIM, download Didi and Amap, and pack the right documents. Tick each item before you board."
 publishedAt: 2026-10-25
 category: "practical"
 image: "/images/blog/china-travel-checklist-2026.webp"
+author: "Jie Zhang"
 ---
 
 **Quick Answer:** Before you fly to China, set up **Alipay** (link your Visa/Mastercard and complete passport verification), buy and install a **China eSIM** that routes data through Hong Kong or Singapore, download **Didi** and **Amap**, and carry **¥200–500 in cash** plus printed hotel addresses in Chinese. Do all of this at home on stable Wi-Fi — app stores and VPN websites are blocked once you're inside China.

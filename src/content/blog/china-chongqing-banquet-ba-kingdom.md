@@ -1,5 +1,5 @@
 ---
-title: "Banquet of the Ba Kingdom (Chongqing): 2026 Price & Review"
+title: "Banquet Hall Chongqing: Ba Kingdom Feast Review"
 description: "Where is the banquet hall in Chongqing? The Banquet of the Ba Kingdom (礼宴巴国) is a 90-minute royal feast with ancient performances. Address, booking, prices, and what to expect."
 publishedAt: 2026-07-26
 category: "culture"

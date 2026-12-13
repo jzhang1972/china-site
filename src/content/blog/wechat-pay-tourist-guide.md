@@ -1,9 +1,10 @@
 ---
-title: "How to Set Up WeChat Pay as a Foreign Tourist in China (2026)"
+title: "How to Set Up WeChat Pay as a Foreign Tourist"
 description: "How to set up WeChat Pay as a foreign tourist: register with your international phone number, activate the wallet, link your credit card, and complete identity verification. Note: WeChat verification can take 2-3 days, so start before you fly."
 publishedAt: 2026-08-04
 category: "practical"
 image: "/images/blog/wechat-pay-tourist-guide.webp"
+author: "Jie Zhang"
 ---
 
 **Quick Answer:** Download WeChat, register with your international phone number, activate WeChat Pay in "Me" → "Services" → "Wallet", link your Visa or Mastercard, and complete passport verification. The setup takes about 10 minutes, but verification can take 2-3 days. Start at least a week before you fly. WeChat Pay charges a 3% fee on transactions over 200 yuan, same as Alipay. If you only set up one app, choose Alipay. Use WeChat Pay as a backup.

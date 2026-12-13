@@ -1,9 +1,10 @@
 ---
-title: "14 Days in China With Only My Phone: A Cashless Experiment"
+title: "14 Days in China: The Cashless Travel Guide"
 description: "My wallet stayed home. My phone went everywhere. How mobile payments work in China's cashless economy."
 publishedAt: 2026-07-14
 category: "stories"
 image: "/images/stories/story-mobile-payment-china.webp"
+author: "YOGOTOCHINA Editorial"
 ---
 
 

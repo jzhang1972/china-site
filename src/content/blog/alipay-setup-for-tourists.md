@@ -1,5 +1,5 @@
 ---
-title: "How to Set Up Alipay as a Foreign Tourist in China (2026)"
+title: "Set Up Alipay in China as a Foreigner (2026)"
 description: "How to set up Alipay as a foreign tourist in China: download the international app, register with your phone number, link your Visa or Mastercard, and complete passport verification. Includes troubleshooting for declined cards and failed facial scans."
 publishedAt: 2026-08-04
 category: "practical"

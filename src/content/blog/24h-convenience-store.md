@@ -1,9 +1,10 @@
 ---
-title: "24/7 Convenience Stores in China: How They Work (No Cashier, No Lines)"
+title: "24/7 Convenience Stores in China: No Cashier, No Lines"
 description: "Walk in. Grab. Scan. Walk out. Total time: 4 minutes. Inside China's fully automated convenience stores."
 publishedAt: 2026-07-11
 category: "stories"
 image: "/images/stories/story-24h-convenience-store-china.webp"
+author: "YOGOTOCHINA Editorial"
 ---
 
 

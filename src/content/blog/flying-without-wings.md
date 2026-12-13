@@ -1,9 +1,10 @@
 ---
-title: "Beijing to Shanghai by High-Speed Train: 4.5 Hours"
+title: "Beijing to Shanghai High-Speed Train: Tickets & Tips"
 description: "1,300 km. 4.5 hours. A coin on the windowsill. Riding China's high-speed train — faster than flying."
 publishedAt: 2026-07-13
 category: "stories"
 image: "/images/stories/story-high-speed-train-china.webp"
+author: "YOGOTOCHINA Editorial"
 ---
 
 

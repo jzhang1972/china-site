@@ -1,9 +1,10 @@
 ---
-title: "The Map of Chinese Flavors: Regional Cuisines Explained"
+title: "Chinese Regional Cuisines: A Flavor Map"
 description: "Chinese food is not one thing. It's a map of regions, climates, and histories. Here's how to read it."
 publishedAt: 2026-07-20
 category: "culture"
 image: "/images/blog/map-of-chinese-flavors.webp"
+author: "Jie Zhang"
 ---
 
 **Quick Answer:** Chinese food is not one cuisine. It is a map shaped by geography, climate, and history. The four classic traditions are Lu (Shandong, wheat-based and savory), Chuan (Sichuan, numbing and hot), Yue (Guangdong, light and fresh), and Huaiyang (Jiangsu, sweet and refined). The Yangtze River divides the wheat north from the rice south. If you travel across China, expect the food to change completely every few hundred kilometers.

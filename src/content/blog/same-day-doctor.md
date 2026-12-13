@@ -1,10 +1,11 @@
 ---
-title: "Seeing a Doctor in China as a Foreigner: Same-Day Visit"
+title: "Same-Day Doctor Visits in China: A Foreigner's Guide"
 description: "Booked at 11 AM. Seen at 2 PM. Total time: 25 minutes. How to see a doctor in China without waiting days."
 publishedAt: 2026-07-10
 category: "stories"
 image: "/images/stories/story-same-day-doctor-china.webp"
 featured: false
+author: "YOGOTOCHINA Editorial"
 
 ---
 

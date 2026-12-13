@@ -1,9 +1,10 @@
 ---
-title: "Shanghai 3-Day Itinerary: A Traveler's Honest Take on What Works"
+title: "Shanghai 3-Day Itinerary: What Actually Works"
 description: "A tested 3-day Shanghai itinerary with real prices, skip-the-line tips, and practical advice you won't find in guidebooks."
 publishedAt: 2026-07-26
 category: "practical"
 image: "/images/blog/shanghai-3-day-itinerary.webp"
+author: "Jie Zhang"
 ---
 
 You've read the glossy guidebooks. Now here's the real version.

@@ -1,9 +1,10 @@
 ---
-title: "Chongqing Travel Guide 2026: Hongya Cave, Liziba & How to Navigate the 8D City"
+title: "Chongqing Travel Guide: Navigating the 8D City"
 description: "A practical Chongqing guide for foreign travelers: how to see Hongya Cave without the crowd, which floor to exit on, what to eat, and how to set up Alipay and Amap before you go."
 publishedAt: 2026-10-28
 category: "practical"
 image: "/images/blog/chongqing-travel-guide.webp"
+author: "Jie Zhang"
 ---
 
 **Quick Answer:** Chongqing is worth 2 to 3 days. The must-see sights are Hongya Cave (go after 7:30 PM and photograph it from Qiansimen Bridge, not the ground floor), the Liziba monorail station (free viewing platform below the station), and a riverfront drone show on weekends. Do not use Google Maps here. Use Amap, set up Alipay before you fly, and use Didi instead of hailing taxis.

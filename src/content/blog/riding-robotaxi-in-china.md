@@ -1,9 +1,10 @@
 ---
-title: "I Took a Driverless Taxi in China: A Traveler’s Story"
+title: "Riding a Driverless Taxi in China: What to Expect"
 description: "What is it like to ride in a Robotaxi in China? One traveler shares the experience of hailing a driverless car in Wuhan."
 publishedAt: 2026-10-27
 category: "culture"
 image: "/images/blog/riding-robotaxi-in-china.webp"
+author: "YOGOTOCHINA Editorial"
 ---
 
 *This is a story from one of our recent trips. It’s not a standard travel guide, but a look at what the future of transportation feels like today.*

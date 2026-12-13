@@ -1,9 +1,10 @@
 ---
-title: "Chinese Red Color Meaning: Symbolism, History & Culture (2026)"
+title: "Chinese Red Color Meaning and Symbolism"
 description: "What does the color red mean in China? Explore the history, symbolism, and cultural significance of red in Chinese culture — from good fortune to revolution."
 publishedAt: 2026-07-21
 category: "culture"
 image: "/images/blog/china-red-color-meaning.webp"
+author: "Jie Zhang"
 ---
 
 **Quick Answer:** In Chinese culture, red symbolizes good fortune, happiness, joy, and prosperity. It is also associated with protection against evil spirits and, in modern times, with political revolution. Red is the most important color in China.

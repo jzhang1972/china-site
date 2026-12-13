@@ -1,9 +1,10 @@
 ---
-title: "Guilin & Li River Guide 2026: Cruise, Bamboo Raft, or Hike?"
+title: "Guilin & Li River: Cruise, Bamboo Raft, or Hike?"
 description: "How to visit the Li River as a foreigner: choose between the Guilin to Yangshuo cruise, the Xingping bamboo raft, and the Yangdi hike. Prices, best months, and the 20 yuan note photo spot."
 publishedAt: 2026-11-13
 category: "culture"
 image: "/images/blog/guilin-china-li-river-tourist-view.webp"
+author: "Jie Zhang"
 featured: false
 ---
 

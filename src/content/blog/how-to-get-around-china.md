@@ -1,9 +1,10 @@
 ---
-title: "How to Get Around China: Didi, High-Speed Trains & Amap (2026)"
+title: "Getting Around China: Didi, High-Speed Trains & Amap"
 description: "A step-by-step guide to getting around China as a foreigner: set up Didi, book high-speed trains, use Amap, and ride the metro with Alipay. Includes what to say when the driver calls."
 publishedAt: 2026-10-26
 category: "practical"
 image: "/images/blog/how-to-get-around-china-2026.webp"
+author: "Jie Zhang"
 ---
 
 **Quick Answer:** Use **Didi** (China's Uber) for short trips, the **metro** for city travel, and **high-speed trains** between cities. Download Didi and Amap before you fly. Didi has an English interface, but drivers call you to confirm your location — use the in-app chat to send a translated message. You don't need a physical train ticket: scan your passport at the gate.

@@ -1,9 +1,10 @@
 ---
-title: "I Took a Night Train Across China and Shared a Cabin with Three Strangers"
+title: "China Night Train: Sharing a Sleeper with Strangers"
 description: "A 15-hour sleeper train journey across China. No Wi-Fi. No privacy. Just three strangers who became friends over noodles and broken Chinese."
 publishedAt: 2026-07-21
 category: "stories"
 image: "/images/blog/china-night-train-sleeper.webp"
+author: "YOGOTOCHINA Editorial"
 ---
 
 The train left Xi'an at 9:30 PM. I had a bed, a ticket, and a translation app that was about to get a workout. What I didn't have was any idea who I'd be sharing a cabin with.

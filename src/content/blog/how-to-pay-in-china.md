@@ -1,9 +1,10 @@
 ---
-title: "How to Pay in China as a Tourist: Alipay, WeChat Pay & Cash (2026)"
+title: "How to Pay in China: Alipay, WeChat & Cash"
 description: "A step-by-step guide to paying in China as a foreigner: set up Alipay, add WeChat Pay as backup, avoid the 3% fee, and know what to do when your card is declined."
 publishedAt: 2026-07-15
 category: "practical"
 image: "/images/blog/how-to-pay-in-china-guide.webp"
+author: "Jie Zhang"
 ---
 
 **Quick Answer:** Set up Alipay before you fly and link your international Visa or Mastercard — that's your primary payment method in China. Add WeChat Pay as a backup (start the verification at least a week before your trip). Carry 800–1,200 yuan in cash for emergencies. Payments under 200 yuan are fee-free on Alipay; transactions over 200 yuan incur a 3% international card fee.

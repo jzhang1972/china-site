@@ -1,5 +1,5 @@
 ---
-title: "How to Book China High-Speed Train Tickets as a Foreigner (2026)"
+title: "China Train Tickets: How Foreigners Book (2026)"
 description: "Step-by-step guide to booking high-speed train tickets in China as a foreigner: Trip.com vs 12306, passport verification, e-tickets, seat classes, and what to do when your passport number is rejected."
 publishedAt: 2026-07-21
 category: "practical"

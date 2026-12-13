@@ -1,10 +1,11 @@
 ---
-title: "I Left My Bag in China. Here's What Happened."
+title: "What Happens When You Lose a Bag in China"
 description: "I left my bag behind in a crowded tourist spot. The system brought it back. A story about trust and safety in China."
 publishedAt: 2026-07-15
 category: "stories"
 image: "/images/stories/story-lost-and-found-china.webp"
 featured: false
+author: "YOGOTOCHINA Editorial"
 ---
 
 

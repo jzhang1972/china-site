@@ -1,9 +1,10 @@
 ---
-title: "How to Choose a Tour Guide in China (Without Getting Scammed)"
+title: "How to Choose a Tour Guide in China"
 description: "Planning to hire a local guide in China? Learn how to spot scams, avoid forced shopping, and find the best private tours or group trips for foreigners."
 publishedAt: 2026-11-16
 category: "practical"
 image: "/images/blog/choosing-tour-guide-china.webp"
+author: "Jie Zhang"
 featured: false
 ---
 

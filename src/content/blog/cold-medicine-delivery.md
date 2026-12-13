@@ -1,9 +1,10 @@
 ---
-title: "Getting Medicine at Midnight in China: A Real Experience"
+title: "Midnight Medicine in China: What to Do When Sick"
 description: "2 AM. 28 yuan. Delivery in 21 minutes. Getting cold medicine delivered in the middle of the night in Chengdu."
 publishedAt: 2026-07-12
 category: "stories"
 image: "/images/stories/story-medicine-delivery-china.webp"
+author: "YOGOTOCHINA Editorial"
 ---
 
 

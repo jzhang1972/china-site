@@ -1,9 +1,10 @@
 ---
-title: "2 AM in Changsha: How I learned to stop worrying and love the street barbecue"
+title: "2 AM in Changsha: The Street Barbecue Guide"
 description: "A late-night street food adventure in Changsha, China. How I learned to stop worrying and love the street barbecue."
 publishedAt: 2026-07-16
 category: "stories"
 image: "/images/stories/story-midnight-barbecue-china.webp"
+author: "YOGOTOCHINA Editorial"
 ---
 
 

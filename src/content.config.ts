@@ -35,6 +35,7 @@ const blog = defineCollection({
     category: z.enum(["practical", "stories", "culture"]),
     image: z.string().optional(),
    featured: z.boolean().optional(),
+    author: z.string().optional(),
 
 
   }),

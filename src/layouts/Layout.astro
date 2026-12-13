@@ -17,7 +17,7 @@ const pageDescription =
     : "";
 
 const siteTitle = pageTitle
-  ? `${pageTitle} · YOGOTOCHINA`
+  ? (pageTitle.length <= 45 ? `${pageTitle} · YOGOTOCHINA` : pageTitle)
   : "YOGOTOCHINA · China Travel Guide";
 
 const siteDescription =

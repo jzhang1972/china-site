@@ -1,9 +1,10 @@
 ---
-title: "Unattended Packages in China: What They Taught Me About Trust"
+title: "Unattended Packages in China: The Trust Factor"
 description: "In the US, a package left on a porch for 10 minutes is gone. In China, packages sit on open shelves for days — and nothing gets taken. A travel lesson in trust."
 publishedAt: 2026-07-26
 category: "culture"
 image: "/images/blog/unattended-packages-china-trust.webp"
+author: "YOGOTOCHINA Editorial"
 ---
 
 I saw it for the first time on a Tuesday afternoon.
