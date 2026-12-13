@@ -13,7 +13,7 @@ const latestPosts = allPosts
 ---
 
 <Layout 
-  title="China Travel Guide 2026: Payments, eSIM, Trains & Culture | YOGOTOCHINA" 
+  title="China Travel Guide 2026: eSIM, Payments & Routes" 
   description="Plan your China trip with confidence. Practical guides on Alipay, eSIM, high-speed trains, and Chongqing travel, plus real stories from travelers."
 >
   <!-- 全宽容器 -->
@@ -25,7 +25,7 @@ const latestPosts = allPosts
         <h1 style="font-size: 2.8rem; font-weight: 600; color: #FFFFFF; text-shadow: 0 2px 12px rgba(0,0,0,0.6); letter-spacing: 4px; margin: 0 0 0.8rem 0;">
           CHINA IS MORE OPEN THAN YOU THINK.
         </h1>
-        <a href="/visa" style="display: inline-block; background-color: rgba(255,255,255,0.2); backdrop-filter: blur(4px); color: white; padding: 0.6rem 1.8rem; border-radius: 30px; text-decoration: none; font-size: 1rem; border: 1px solid rgba(255,255,255,0.3); transition: background-color 0.2s;">
+        <a href="/visa/" style="display: inline-block; background-color: rgba(255,255,255,0.2); backdrop-filter: blur(4px); color: white; padding: 0.6rem 1.8rem; border-radius: 30px; text-decoration: none; font-size: 1rem; border: 1px solid rgba(255,255,255,0.3); transition: background-color 0.2s;">
           Check your Visa →
         </a>
       </div>
@@ -157,7 +157,7 @@ const latestPosts = allPosts
         <span style="display: inline-block; margin-top: 0.5rem; color: #C49E3A; font-weight: 500; border-bottom: 2px solid #C49E3A;">China Travel Checklist →</span>
       </a>
 
-      <a href="/visa" style="flex: 1; border-radius: 20px; overflow: hidden; background: #1F2A2E; padding: 1.5rem; display: flex; flex-direction: column; justify-content: center; text-decoration: none; text-align: center; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
+      <a href="/visa/" style="flex: 1; border-radius: 20px; overflow: hidden; background: #1F2A2E; padding: 1.5rem; display: flex; flex-direction: column; justify-content: center; text-decoration: none; text-align: center; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'">
         <img 
           src="/images/home/china-visa-requirements-icon.webp" 
           alt="Chinese visa and passport requirements icon" 
@@ -180,7 +180,7 @@ const latestPosts = allPosts
       <h2 style="font-size: 1.5rem; font-weight: 700; color: #1F2A2E; margin: 0 0 0.4rem 0; letter-spacing: -0.5px;">
         Start Here
       </h2>
-      <p style="font-size: 0.95rem; color: #6c757d; margin: 0;">
+      <p style="font-size: 0.95rem; color: #555; margin: 0;">
         The two guides most travelers read first.
       </p>
     </div>
@@ -201,10 +201,10 @@ const latestPosts = allPosts
       <a href="/blog/china-chongqing-banquet-ba-kingdom/" style="display: flex; flex-direction: column; background: #FFFFFF; border: 1px solid #EDEAE0; border-radius: 16px; overflow: hidden; text-decoration: none; transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 12px 30px rgba(0,0,0,0.08)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';">
         <img src="/images/hero/chongqing-china-ba-kingdom-banquet.webp" alt="Ba Kingdom royal banquet performance in Chongqing, China" loading="lazy" style="width: 100%; height: 180px; object-fit: cover; display: block;">
         <div style="padding: 1.5rem; flex: 1; display: flex; flex-direction: column;">
-          <p style="font-size: 0.75rem; color: #C49E3A; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 0.5rem 0;">Culture</p>
+          <p style="font-size: 0.75rem; color: #a47b17; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 0 0 0.5rem 0;">Culture</p>
           <h3 style="font-size: 1.15rem; font-weight: 700; color: #1F2A2E; margin: 0 0 0.5rem 0; line-height: 1.4;">Banquet Hall Chongqing</h3>
           <p style="font-size: 0.9rem; color: #6c757d; margin: 0 0 1rem 0; line-height: 1.5; flex: 1;">The Ba Kingdom royal feast: what it costs, where it is, and how to book it.</p>
-          <span style="font-size: 0.85rem; color: #C49E3A; font-weight: 600;">Read the banquet guide →</span>
+          <span style="font-size: 0.85rem; color: #a47b17; font-weight: 600;">Read the banquet guide →</span>
         </div>
       </a>
 
@@ -219,7 +219,7 @@ const latestPosts = allPosts
       <h2 style="font-size: 1.6rem; font-weight: 700; color: #1F2A2E; margin: 0 0 0.5rem 0; letter-spacing: -0.5px;">
         Latest Guides & Stories
       </h2>
-      <p style="font-size: 0.95rem; color: #6c757d; margin: 0;">
+      <p style="font-size: 0.95rem; color: #555; margin: 0;">
         Fresh insights from China, updated weekly.
       </p>
     </div>
@@ -232,9 +232,9 @@ const latestPosts = allPosts
             <img src={post.data.image} alt={post.data.title} style="width: 100%; height: 100%; object-fit: cover; display: block;">
           </div>
           <div style="padding: 1.5rem; flex: 1; display: flex; flex-direction: column;">
-            <h4 style="font-size: 1.1rem; font-weight: 700; color: #1F2A2E; margin: 0 0 0.5rem 0; line-height: 1.4;">{post.data.title}</h4>
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: #1F2A2E; margin: 0 0 0.5rem 0; line-height: 1.4;">{post.data.title}</h3>
             <p style="font-size: 0.85rem; color: #6c757d; margin: 0 0 1rem 0; line-height: 1.5; flex: 1;">{post.data.description.slice(0, 80)}...</p>
-            <span style="font-size: 0.85rem; color: #C49E3A; font-weight: 600;">Read →</span>
+            <span style="font-size: 0.85rem; color: #a47b17; font-weight: 600;">Read →</span>
           </div>
         </a>
       ))}
@@ -242,7 +242,7 @@ const latestPosts = allPosts
       <!-- 4：右下角 Checklist 转化方块 -->
       <div style="background: #2D6A4F; border-radius: 16px; padding: 2rem; display: flex; flex-direction: column; justify-content: center; text-align: center; box-shadow: 0 4px 20px rgba(45, 106, 79, 0.15);">
         <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">📋</div>
-        <h4 style="font-size: 1.3rem; font-weight: 700; color: #FFFFFF; margin: 0 0 0.5rem 0;">Ready for your trip?</h4>
+        <h3 style="font-size: 1.3rem; font-weight: 700; color: #FFFFFF; margin: 0 0 0.5rem 0;">Ready for your trip?</h3>
         <p style="font-size: 0.9rem; color: rgba(255,255,255,0.85); margin: 0 0 1.5rem 0; line-height: 1.5;">
           Make sure you have everything you need before you fly.
         </p>

@@ -97,10 +97,7 @@ const siteDescription =
       content="https://yogotochina.com/og-image.webp"
     />
 
-<link
-  rel="canonical"
-  href={Astro.url.href}
-/>
+<link rel="canonical" href={`https://yogotochina.com${Astro.url.pathname}`} />
 
 <!-- ===== 结构化数据 (JSON-LD) ===== -->
 <script type="application/ld+json" set:html={JSON.stringify({
@@ -119,12 +116,7 @@ const siteDescription =
 />
 
     <!-- 预加载首页主要图片 -->
-    <link
-      rel="preload"
-      as="image"
-      href="/images/hero/tech-chongqing-hongyadong-night-stilt-houses-river-china.webp"
-      fetchpriority="high"
-    />
+<link rel="preload" as="image" href="/images/hero/chongqing-china-cyberpunk-night.webp" fetchpriority="high" />
 
     <link
       rel="preconnect"
@@ -847,31 +839,31 @@ languages: [
             </li>
 
             <li>
-              <a href="/stories">Only in China</a>
+              <a href="/stories/">Only in China</a>
             </li>
 
             <li>
-              <a href="/myths">Myths</a>
+              <a href="/myths/">Myths</a>
             </li>
 
             <li>
-              <a href="/findway">Routes</a>
+              <a href="/findway/">Routes</a>
             </li>
 
             <li>
-              <a href="/tours">Tours</a>
+              <a href="/tours/">Tours</a>
             </li>
 
             <li>
-              <a href="/tools">Before You Go</a>
+              <a href="/tools/">Before You Go</a>
             </li>
 
             <li>
-              <a href="/visa">Visa</a>
+              <a href="/visa/">Visa</a>
             </li>
          
 <li>
-  <a href="/blog">Blog</a>
+  <a href="/blog/">Blog</a>
 </li>
 
 
@@ -920,31 +912,31 @@ languages: [
         </li>
 
         <li>
-          <a href="/stories">Only in China</a>
+          <a href="/stories/">Only in China</a>
         </li>
 
         <li>
-          <a href="/myths">Myths</a>
+          <a href="/myths/">Myths</a>
         </li>
 
         <li>
-          <a href="/findway">Routes</a>
+          <a href="/findway/">Routes</a>
         </li>
 
         <li>
-          <a href="/tours">Tours</a>
+          <a href="/tours/">Tours</a>
         </li>
 
         <li>
-          <a href="/tools">Before You Go</a>
+          <a href="/tools/">Before You Go</a>
         </li>
 
         <li>
-          <a href="/visa">Visa</a>
+          <a href="/visa/">Visa</a>
         </li>
 
 	<li>
-  <a href="/blog">Blog</a>
+  <a href="/blog/">Blog</a>
 </li>
 
       </ul>
@@ -976,28 +968,28 @@ languages: [
 
           <ul>
             <li>
-              <a href="/stories">Only in China</a>
+              <a href="/stories/">Only in China</a>
             </li>
 
             <li>
-              <a href="/myths">Myths</a>
+              <a href="/myths/">Myths</a>
             </li>
 
             <li>
-              <a href="/findway">Routes</a>
+              <a href="/findway/">Routes</a>
             </li>
 
             <li>
-              <a href="/tours">Tours</a>
+              <a href="/tours/">Tours</a>
             </li>
 
             <li>
-              <a href="/tools">Before You Go</a>
+              <a href="/tools/">Before You Go</a>
             </li>
 
 
 
-  <li><a href="/blog">Blog</a></li>  <!-- ← 新增 -->
+  <li><a href="/blog/">Blog</a></li>  <!-- ← 新增 -->
 
           </ul>
         </div>
@@ -1007,19 +999,19 @@ languages: [
 
           <ul>
             <li>
-              <a href="/contact">Contact Us</a>
+              <a href="/contact/">Contact Us</a>
             </li>
 
             <li>
-              <a href="/privacy">Privacy Policy</a>
+              <a href="/privacy/">Privacy Policy</a>
             </li>
 
             <li>
-              <a href="/disclaimer">Disclaimer</a>
+              <a href="/disclaimer/">Disclaimer</a>
             </li>
 
             <li>
-              <a href="/about">About</a>
+              <a href="/about/">About</a>
             </li>
           </ul>
         </div>
