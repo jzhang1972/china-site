@@ -37,6 +37,11 @@ const blog = defineCollection({
    featured: z.boolean().optional(),
     author: z.string().optional(),
 
+    faq: z.array(z.object({
+  question: z.string(),
+  answer: z.string()
+})).optional(),
+
 
   }),
 });
